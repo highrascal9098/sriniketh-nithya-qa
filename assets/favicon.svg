@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Sriniketh and Nithya">
+  <rect width="64" height="64" rx="10" fill="#0a0b0d"/>
+  <g fill="none" stroke="#ece9e2" stroke-width="3.5" stroke-linecap="square">
+    <path d="M22 17 L11 32 L22 47"/>
+    <path d="M42 17 L53 32 L42 47"/>
+  </g>
+  <path d="M37 14 L27 50" stroke="#ff5a2a" stroke-width="3.5" stroke-linecap="square"/>
+</svg>
