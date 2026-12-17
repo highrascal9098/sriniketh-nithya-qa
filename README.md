@@ -1,4 +1,4 @@
-# Sriniketh & Nithya — QA contract team
+# Unnamed — QA contract team
 
 **Live site:** <https://highrascal9098.github.io/sriniketh-nithya-qa/>
 
