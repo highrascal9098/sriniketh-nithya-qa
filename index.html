@@ -43,6 +43,7 @@
       <nav class="nav" aria-label="Primary">
         <a href="#services">Services</a>
         <a href="#practice">In practice</a>
+        <a href="#open-source">Open source</a>
         <a href="#approach">Approach</a>
         <a href="#team">Team</a>
         <a href="#engagements">Engagements</a>
@@ -62,11 +63,12 @@
     <nav aria-label="Mobile">
       <a href="#services"><span>01</span>Services</a>
       <a href="#practice"><span>02</span>In practice</a>
-      <a href="#approach"><span>03</span>Approach</a>
-      <a href="#team"><span>04</span>Team</a>
-      <a href="#engagements"><span>05</span>Engagements</a>
-      <a href="#questions"><span>06</span>Questions</a>
-      <a href="#contact"><span>07</span>Contact</a>
+      <a href="#open-source"><span>03</span>Open source</a>
+      <a href="#approach"><span>04</span>Approach</a>
+      <a href="#team"><span>05</span>Team</a>
+      <a href="#engagements"><span>06</span>Engagements</a>
+      <a href="#questions"><span>07</span>Questions</a>
+      <a href="#contact"><span>08</span>Contact</a>
     </nav>
     <div class="mobile-nav-foot">
       <p>Booking from January 2027.</p>
@@ -273,10 +275,97 @@ test(<span class="c-str">'guest can complete a card payment'</span>, <span class
       </div>
     </section>
 
+    <section class="section section-alt" id="open-source">
+      <div class="shell">
+        <div class="section-head" data-reveal>
+          <p class="label">04 / Open source</p>
+          <h2>The work is public.<em> Read it, run it, judge it.</em></h2>
+        </div>
+        <p class="section-intro" data-reveal>
+          These repositories are working proof of how we build and audit —
+          frameworks, a flakiness audit CLI, audit templates, and an agent
+          kit. Not slideware. Everything MIT, everything reproducible.
+        </p>
+
+        <div class="oss-grid">
+          <article class="oss-card" data-reveal style="--delay: 60ms">
+            <div class="oss-body">
+              <span class="oss-name">highrascal9098/playwright-ts-framework</span>
+              <h3>Reference Playwright + TypeScript framework</h3>
+              <p>Typed fixtures, page objects, Zod API contracts, and CI
+              running E2E on TodoMVC plus API contract tests on JSONPlaceholder.</p>
+              <ul class="highlights">
+                <li>Typed fixtures + page objects</li>
+                <li>Zod API contract tests</li>
+                <li>Desktop and mobile Chrome</li>
+                <li>CI: typecheck, lint, tests</li>
+              </ul>
+              <ul class="tags"><li>Playwright</li><li>TypeScript</li><li>Zod</li><li>GitHub Actions</li></ul>
+            </div>
+            <a class="oss-link" href="https://github.com/highrascal9098/playwright-ts-framework" target="_blank" rel="noopener">View repository <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="oss-card" data-reveal style="--delay: 140ms">
+            <div class="oss-body">
+              <span class="oss-name">highrascal9098/qa-flake-audit</span>
+              <h3>Flakiness audit CLI</h3>
+              <p>Scans Playwright/Cypress-style suites for waitForTimeout,
+              .only, networkidle, brittle selectors, random data, and retries;
+              writes a prioritized Markdown or JSON report.</p>
+              <ul class="highlights">
+                <li>Nine flakiness rules with line numbers</li>
+                <li>Markdown and JSON report formats</li>
+                <li>--fail-on gating for CI</li>
+                <li>Zero runtime dependencies</li>
+              </ul>
+              <ul class="tags"><li>Node</li><li>TypeScript</li><li>CLI</li><li>Static analysis</li></ul>
+            </div>
+            <a class="oss-link" href="https://github.com/highrascal9098/qa-flake-audit" target="_blank" rel="noopener">View repository <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="oss-card" data-reveal style="--delay: 220ms">
+            <div class="oss-body">
+              <span class="oss-name">highrascal9098/qa-audit-playbook</span>
+              <h3>Audit playbook &amp; templates</h3>
+              <p>Test strategy, audit report, sprint checklist, Playwright
+              code review, and release readiness — ready to copy into an
+              engagement repo and fill in.</p>
+              <ul class="highlights">
+                <li>Test strategy and test plan templates</li>
+                <li>Audit report with keep/fix/delete</li>
+                <li>10-day audit sprint checklist</li>
+                <li>Fictional Acme Storefront sample report</li>
+              </ul>
+              <ul class="tags"><li>Templates</li><li>Checklists</li><li>Test strategy</li></ul>
+            </div>
+            <a class="oss-link" href="https://github.com/highrascal9098/qa-audit-playbook" target="_blank" rel="noopener">View repository <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="oss-card" data-reveal style="--delay: 300ms">
+            <div class="oss-body">
+              <span class="oss-name">highrascal9098/qa-agent-kit</span>
+              <h3>QA agent kit</h3>
+              <p>AGENTS.md, skills, prompts, Playwright MCP config, and
+              guardrails so an AI coding agent can inspect and QA a web
+              project — plus a one-command install script.</p>
+              <ul class="highlights">
+                <li>AGENTS.md + agent policy guardrails</li>
+                <li>Recon, flake audit, test authoring, run/report, PR review</li>
+                <li>Playwright MCP configuration</li>
+                <li>Install into any target project</li>
+              </ul>
+              <ul class="tags"><li>Agents</li><li>AGENTS.md</li><li>Playwright MCP</li><li>Guardrails</li></ul>
+            </div>
+            <a class="oss-link" href="https://github.com/highrascal9098/qa-agent-kit" target="_blank" rel="noopener">View repository <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="section section-alt" id="approach">
       <div class="shell">
         <div class="section-head" data-reveal>
-          <p class="label">04 / Approach</p>
+          <p class="label">05 / Approach</p>
           <h2>Four steps. No mystery.</h2>
         </div>
 
@@ -321,7 +410,7 @@ test(<span class="c-str">'guest can complete a card payment'</span>, <span class
 
     <section class="section shell" id="team">
       <div class="section-head" data-reveal>
-        <p class="label">05 / Team</p>
+        <p class="label">06 / Team</p>
         <h2>Two people. <em>Both on the call.</em></h2>
       </div>
       <p class="section-intro" data-reveal>No account managers, no bait-and-switch. The people you meet are the people doing the work.</p>
@@ -364,7 +453,7 @@ test(<span class="c-str">'guest can complete a card payment'</span>, <span class
     <section class="section section-alt" id="engagements">
       <div class="shell">
         <div class="section-head" data-reveal>
-          <p class="label">06 / Engagements</p>
+          <p class="label">07 / Engagements</p>
           <h2>Ways to work together.</h2>
         </div>
 
@@ -412,7 +501,7 @@ test(<span class="c-str">'guest can complete a card payment'</span>, <span class
 
     <section class="section shell" id="questions">
       <div class="section-head" data-reveal>
-        <p class="label">07 / Questions</p>
+        <p class="label">08 / Questions</p>
         <h2>Before you ask.</h2>
       </div>
 
@@ -447,7 +536,7 @@ test(<span class="c-str">'guest can complete a card payment'</span>, <span class
     <section class="section shell" id="contact">
       <div class="contact-panel" data-reveal>
         <div class="contact-main">
-          <p class="label">08 / Contact</p>
+          <p class="label">09 / Contact</p>
           <h2>Have a suite that needs a <em>spine?</em></h2>
           <p>Tell us what's failing, what's slow, or what you're about to build. We'll reply with a straight answer and a suggested next step — usually within two working days.</p>
           <a class="btn btn-large" href="mailto:hello@example.com?subject=QA%20contract%20enquiry">hello@example.com <span aria-hidden="true">↗</span></a>
@@ -478,6 +567,7 @@ test(<span class="c-str">'guest can complete a card payment'</span>, <span class
     </div>
     <div class="shell footer-bottom">
       <span>© <span id="year">2026</span> Unnamed</span>
+      <a href="https://github.com/highrascal9098" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
       <a href="#top">Back to top ↑</a>
     </div>
   </footer>
