@@ -1,5 +1,7 @@
 # Sriniketh & Nithya — QA contract team
 
+**Live site:** <https://highrascal9098.github.io/sriniketh-nithya-qa/>
+
 A hand-built, static one-page site for a two-person QA automation contract team.
 
 - **Sriniketh** — QA Architect (Playwright + TypeScript)
@@ -17,18 +19,21 @@ python -m http.server 8080
 
 Then open <http://localhost:8080>.
 
-You can also open `index.html` directly in a browser, but a local server is closer to how GitHub Pages will serve it.
+You can also open `index.html` directly in a browser, but a local server is closer to how GitHub Pages serves it.
 
-## Before publishing
+## Editing the site
 
-1. **Replace the contact email.** `hello@example.com` appears in two places in `index.html`:
+The repo deploys automatically on every push to `main` via GitHub Actions.
+
+1. **Replace the contact email.** `hello@example.com` is a placeholder and appears in two places in `index.html`:
    - the mobile menu footer
    - the main contact button (`mailto:` link)
 2. **Check the photos.** They live in `assets/`:
    - `assets/sriniketh.jpg`
    - `assets/nithya.jpg`
-3. **Update availability** if needed. The site currently says “Booking Jan 2027” in the header and footer.
+3. **Update availability** if needed. The site currently says “Booking Jan 2027” in the header, contact copy, and OG image.
 4. **Optional:** add LinkedIn URLs next to the contact section once you have them.
+5. **Optional:** regenerate `assets/og.png` if the headline or availability changes.
 
 ## Deploying
 
@@ -40,10 +45,10 @@ In the GitHub repo:
 2. Set **Source** to **GitHub Actions**.
 3. Push to `main` (or run the workflow manually from the **Actions** tab).
 
-The site will be available at:
+The site is available at:
 
 ```
-https://<your-github-username>.github.io/<repo-name>/
+https://highrascal9098.github.io/sriniketh-nithya-qa/
 ```
 
 ## Structure
@@ -55,6 +60,7 @@ https://<your-github-username>.github.io/<repo-name>/
 │   ├── styles.css
 │   ├── main.js
 │   ├── favicon.svg
+│   ├── og.png
 │   ├── sriniketh.jpg
 │   └── nithya.jpg
 ├── .github/workflows/pages.yml
