@@ -864,7 +864,22 @@ button { font: inherit; color: inherit; }
   transition: filter 0.6s var(--ease), transform 0.9s var(--ease);
 }
 .portrait--sriniketh img { object-position: 62% 32%; }
-.portrait--nithya img { object-position: 50% 38%; }
+.portrait-monogram {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(120% 90% at 30% 20%, rgba(255, 90, 42, 0.14), transparent 55%),
+    linear-gradient(145deg, #1b1e24 0%, #111317 55%, #0c0d10 100%);
+  font-family: var(--serif);
+  font-size: clamp(96px, 12vw, 168px);
+  line-height: 1;
+  color: rgba(236, 233, 226, 0.22);
+  user-select: none;
+  transition: color 0.6s var(--ease);
+}
+.person:hover .portrait-monogram { color: rgba(236, 233, 226, 0.32); }
 .person:hover .portrait img {
   filter: grayscale(0.35) contrast(1.03) brightness(1);
   transform: scale(1.015);

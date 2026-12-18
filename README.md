@@ -28,9 +28,8 @@ The repo deploys automatically on every push to `main` via GitHub Actions.
 1. **Replace the contact email.** `hello@example.com` is a placeholder and appears in two places in `index.html`:
    - the mobile menu footer
    - the main contact button (`mailto:` link)
-2. **Check the photos.** They live in `assets/`:
+2. **Check the photo.** It lives in `assets/`:
    - `assets/sriniketh.jpg`
-   - `assets/nithya.jpg`
 3. **Update availability** if needed. The site currently says “Booking Jan 2027” in the header, contact copy, and OG image.
 4. **Optional:** add LinkedIn URLs next to the contact section once you have them.
 5. **Optional:** regenerate `assets/og.png` if the headline or availability changes.
@@ -61,8 +60,7 @@ https://highrascal9098.github.io/sriniketh-nithya-qa/
 │   ├── main.js
 │   ├── favicon.svg
 │   ├── og.png
-│   ├── sriniketh.jpg
-│   └── nithya.jpg
+│   └── sriniketh.jpg
 ├── .github/workflows/pages.yml
 ├── .nojekyll
 └── README.md
