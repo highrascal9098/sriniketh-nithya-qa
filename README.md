@@ -77,6 +77,8 @@ Four public repos show how we build and audit:
 
 All MIT licensed. No invented metrics or clients.
 
+**Service brochure:** [qa-service-brochure](https://github.com/highrascal9098/qa-service-brochure) — dark-mode, print-ready A4 PDF, linked from the contact section and footer.
+
 ## Notes
 
 - All links use relative paths, so the site works from a GitHub Pages project subpath.

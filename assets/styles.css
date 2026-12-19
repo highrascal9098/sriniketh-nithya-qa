@@ -1172,6 +1172,22 @@ button { font: inherit; color: inherit; }
   color: var(--muted);
   margin-bottom: 32px;
 }
+.brochure-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 18px;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  text-decoration: none;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 4px;
+  transition: color 0.2s var(--ease), border-color 0.2s var(--ease);
+}
+.brochure-link:hover { color: var(--text); border-color: var(--accent); }
 
 .contact-side {
   padding-top: 10px;
