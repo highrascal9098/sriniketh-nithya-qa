@@ -1173,10 +1173,11 @@ button { font: inherit; color: inherit; }
   margin-bottom: 32px;
 }
 .brochure-link {
-  display: inline-flex;
+  display: flex;
   align-items: center;
   gap: 8px;
-  margin-top: 18px;
+  width: fit-content;
+  margin-top: 20px;
   font-family: var(--mono);
   font-size: 10.5px;
   letter-spacing: 0.08em;
