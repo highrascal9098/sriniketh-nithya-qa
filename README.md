@@ -1,8 +1,10 @@
-# Unnamed — QA contract team
+# Unnamed — QA automation team
 
 **Live site:** <https://highrascal9098.github.io/sriniketh-nithya-qa/>
 
-A hand-built, static one-page site for a two-person QA automation contract team.
+A hand-built, static one-page site for a two-person QA automation team.
+The primary offer is a fixed-scope **2-week suite audit**; every primary CTA
+points to it.
 
 - **Sriniketh** — QA Architect (Playwright + TypeScript)
 - **Nithya** — Business Manager
@@ -25,9 +27,10 @@ You can also open `index.html` directly in a browser, but a local server is clos
 
 The repo deploys automatically on every push to `main` via GitHub Actions.
 
-1. **Replace the contact email.** `hello@example.com` is a placeholder and appears in two places in `index.html`:
+1. **Replace the contact email.** `hello@example.com` is a placeholder and appears in three places in `index.html`:
    - the mobile menu footer
-   - the main contact button (`mailto:` link)
+   - the contact section's direct email link
+   - the main contact button's `mailto:` link (also pre-fills the audit request subject and body)
 2. **Check the photo.** It lives in `assets/`:
    - `assets/sriniketh.jpg`
 3. **Update availability** if needed. The site currently says “Booking Jan 2027” in the header, contact copy, and OG image.

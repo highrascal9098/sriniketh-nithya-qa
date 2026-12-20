@@ -1,5 +1,5 @@
 /* =========================================================
-   Unnamed — QA contract team
+   Unnamed — QA automation team
    Hand-built stylesheet. No framework, no utility soup.
    ========================================================= */
 
@@ -1005,6 +1005,42 @@ button { font: inherit; color: inherit; }
   color: var(--faint);
 }
 
+.eng--featured {
+  border-color: #3a2a24;
+  background: linear-gradient(180deg, rgba(255, 90, 42, 0.06), transparent 55%), var(--bg);
+}
+.eng--featured::before { width: calc(100% + 2px); }
+.eng-flag {
+  position: absolute;
+  top: 22px;
+  right: 22px;
+  padding: 4px 7px;
+  border: 1px solid rgba(255, 90, 42, 0.45);
+  font-family: var(--mono);
+  font-size: 8.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.eng-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  align-self: flex-start;
+  margin-top: 20px;
+  padding: 11px 15px;
+  border: 1px solid var(--text);
+  background: var(--text);
+  color: var(--bg);
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background 0.25s var(--ease), border-color 0.25s var(--ease), color 0.25s var(--ease);
+}
+.eng-cta:hover { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+
 .eng-note {
   margin-top: 40px;
   font-size: 14px;
@@ -1189,6 +1225,25 @@ button { font: inherit; color: inherit; }
   transition: color 0.2s var(--ease), border-color 0.2s var(--ease);
 }
 .brochure-link:hover { color: var(--text); border-color: var(--accent); }
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 22px;
+  margin-top: 20px;
+}
+.contact-links .brochure-link { margin-top: 0; }
+.contact-email {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  text-decoration: none;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 4px;
+  transition: color 0.2s var(--ease), border-color 0.2s var(--ease);
+}
+.contact-email:hover { color: var(--text); border-color: var(--accent); }
 
 .contact-side {
   padding-top: 10px;
@@ -1372,6 +1427,8 @@ button { font: inherit; color: inherit; }
   .code-copy .lead { font-size: 20px; }
   .margin-note { font-size: 20px !important; }
   .contact-panel { padding: 28px 20px; }
+  .eng-flag { position: static; align-self: flex-start; margin-bottom: 14px; }
+  .contact-links { gap: 10px 16px; }
   .footer-grid { grid-template-columns: 1fr; }
   .footer-brand { grid-column: auto; }
 }
